@@ -1,1 +1,1 @@
-Welcome to the Evil-DICOM wiki!
+All Evil DICOM API documentation, examples, and tutorials are located at [the Evil DICOM site.](http://evildicom.rexcardan.com/)
