@@ -1,1 +1,1 @@
-All Evil DICOM API documentation, examples, and tutorials are located at [the Evil DICOM site.](http://evildicom.rexcardan.com/)
+All Evil DICOM API documentation, examples, and tutorials are located at [the Evil DICOM site.](http://rexcardan.github.io/Evil-DICOM/index.html)
